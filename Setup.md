@@ -74,19 +74,7 @@ docker-compose -p weblate -f docker-compose.yml -f docker-compose.override.yml
 * 單語言的基底語言檔:無
 * 語言篩選:^(zh_TW)$
 
-## FreeOTP.android
-* 來源:https://github.com/moda-l10n/freeotp-android
-* 分支(branch):i18n
-* 提交(commit):65f020beee2778f4755d7f711107cb95374c6fbd
-* 版本:2.0.3
-* 日期:2024/8/15
 
-## Weblate 翻譯元件
-* 組件名稱:android
-* 檔案格式:Android 字串資源
-* 檔案遮罩:mobile/src/main/res/values-*/strings.xml
-* 單語言的基底語言檔:mobile/src/main/res/values/strings.xml
-* 語言篩選:^(zh-rTW)$
 
 
 
